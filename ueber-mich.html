@@ -21,6 +21,8 @@
   <meta property="og:image:alt" content="Andrea Weißmantel – Diplom-Sozialpädagogin und MBSR-Lehrerin">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.mbsr-meditation.de/andrea-weissmantel.jpeg">
+  <link rel="preload" href="fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces-var-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=11">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=4">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=4">
@@ -29,6 +31,15 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://www.mbsr-meditation.de/ueber-mich#person",
+    "url": "https://www.mbsr-meditation.de/ueber-mich",
+    "image": "https://www.mbsr-meditation.de/andrea-weissmantel.jpeg",
+    "worksFor": {"@id": "https://www.mbsr-meditation.de/#business"},
+    "knowsAbout": ["MBSR", "Achtsamkeit", "Meditation", "Yoga", "Stressbewältigung"],
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "Fachhochschule Darmstadt"},
+      {"@type": "EducationalOrganization", "name": "Odenwald-Institut"}
+    ],
     "name": "Andrea Weißmantel",
     "jobTitle": "Dipl. Sozialpädagogin, MBSR-Lehrerin",
     "description": "Zertifizierte MBSR-Lehrerin mit über 30 Jahren Erfahrung in Yoga und Meditation",
@@ -92,7 +103,7 @@
       <div class="container">
         <div class="split-section fade-in">
           <div class="split-image">
-            <img src="andrea-weissmantel.jpeg" alt="Andrea Weißmantel – Diplom-Sozialpädagogin und MBSR-Lehrerin" width="1179" height="1444" loading="lazy">
+            <img src="andrea-weissmantel.jpeg" alt="Andrea Weißmantel – Diplom-Sozialpädagogin und MBSR-Lehrerin" width="1179" height="1444" loading="eager" fetchpriority="high">
           </div>
           <div class="split-content">
             <span class="section-label">Ihre Kursleiterin</span>

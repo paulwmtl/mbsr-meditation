@@ -4,6 +4,12 @@
   "redirects": [
     {
       "source": "/:path*",
+      "has": [{ "type": "host", "value": "mbsr-meditation.vercel.app" }],
+      "destination": "https://www.mbsr-meditation.de/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
       "has": [{ "type": "host", "value": "mbsr-meditation.de" }],
       "destination": "https://www.mbsr-meditation.de/:path*",
       "permanent": true
